@@ -1,0 +1,57 @@
+/* ===================== BASE SIDEBAR ===================== */
+
+.base-sidebar {
+  width: 220px;
+  background: #042470;
+  color: #e5e7eb;
+  padding-top: 12px;
+  transition: width 0.25s ease;
+}
+
+.base-sidebar.collapsed {
+  width: 64px;
+}
+
+/* ===================== NAV ===================== */
+
+.base-sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===================== ITEM ===================== */
+
+.base-sidebar-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 18px;
+  background: none;
+  border: none;
+  color: #d1d5db;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+}
+
+.base-sidebar-item:hover {
+  background: #1f2937;
+}
+
+.base-sidebar-item.active {
+  background: #1f2937;
+  border-left: 3px solid #3b82f6;
+  color: #ffffff;
+}
+
+/* ===================== ICON + LABEL ===================== */
+
+.base-icon {
+  font-size: 18px;
+  min-width: 18px;
+}
+
+.base-label {
+  white-space: nowrap;
+}

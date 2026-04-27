@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node (Frontend)
+node_modules/
+build/
+dist/
+
+# Logs & runtime data
+logs/
+recordings/
+uploads/
+instance/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+venv/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Runtime data
+instance/
+uploads/
+logs/
+recordings/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store

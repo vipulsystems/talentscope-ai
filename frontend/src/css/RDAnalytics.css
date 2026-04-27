@@ -1,0 +1,103 @@
+/* ===== PAGE WRAPPER ===== */
+.rd-analytics {
+  padding: 24px;
+  background: #f9fafb;
+  min-height: 100%;
+}
+
+.rd-analytics h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* ===== EMPTY STATE ===== */
+.rd-analytics > div:first-of-type {
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px dashed #d1d5db;
+}
+
+/* ===== GRID ===== */
+.rd-analytics {
+  display: block;
+}
+
+.rd-analytics .report-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rd-analytics .report-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== HEADER ===== */
+.report-card > div:first-child {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+/* ===== METRICS ===== */
+.report-card div {
+  font-size: 13px;
+  color: #374151;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.report-card div strong {
+  color: #111827;
+}
+
+/* ===== SCORE HIGHLIGHT ===== */
+.report-card div:nth-last-child(2) {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.report-card div:nth-last-child(2) strong {
+  color: #2563eb;
+}
+
+/* ===== RECOMMENDATION ===== */
+.report-card div:last-child {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Strong fit */
+.report-card div:last-child:has(:contains("Strong Fit")) {
+  color: #166534;
+}
+
+/* Needs review */
+.report-card div:last-child:has(:contains("Needs Review")) {
+  color: #92400e;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .report-card {
+    padding: 16px;
+  }
+
+  .report-card div {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

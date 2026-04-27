@@ -1,0 +1,137 @@
+/* ===== PAGE WRAPPER ===== */
+.rd-profile {
+  padding: 24px;
+  background: #f9fafb;
+  min-height: 100%;
+}
+
+.rd-profile h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+/* ===== PROFILE CARD ===== */
+.rd-profile-card {
+  max-width: 620px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== HEADER ===== */
+.rd-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Avatar */
+.rd-profile-header .avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rd-profile-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #111827;
+}
+
+.rd-profile-header p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 2px 0 0;
+}
+
+/* ===== FORM ===== */
+.rd-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.form-group input {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ===== ACTIONS ===== */
+.form-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rd-btn {
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.rd-btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.rd-btn-primary:hover {
+  background: #1e40af;
+}
+
+.rd-btn-primary:active {
+  transform: translateY(1px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+  .rd-profile-card {
+    padding: 20px;
+  }
+
+  .rd-profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

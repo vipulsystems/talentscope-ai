@@ -1,0 +1,135 @@
+/* ===== PAGE WRAPPER ===== */
+.rd-interviews {
+  padding: 24px;
+  background: #f9fafb;
+  min-height: 100%;
+}
+
+.rd-interviews h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* ===== EMPTY / LOADING ===== */
+.rd-interviews .empty-state {
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px dashed #d1d5db;
+}
+
+/* ===== LIST ===== */
+.interview-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== INTERVIEW CARD ===== */
+.interview-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e5e7eb;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.interview-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== LEFT ===== */
+.it-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.it-job {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.it-time {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ===== STATUS BADGES ===== */
+.status-badge {
+  display: inline-block;
+  width: fit-content;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+  text-transform: capitalize;
+}
+
+/* Scheduled */
+.status-badge.scheduled {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+/* Completed */
+.status-badge.completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Cancelled */
+.status-badge.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ===== RIGHT ===== */
+.it-right {
+  display: flex;
+  align-items: center;
+}
+
+/* ===== BUTTONS ===== */
+.it-right button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s ease;
+}
+
+.it-right .secondary {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.it-right .secondary:hover {
+  background: #e5e7eb;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .interview-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .it-right {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

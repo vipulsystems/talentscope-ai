@@ -1,0 +1,199 @@
+/* ================= WRAPPER ================= */
+.rd-applicants {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeIn 0.25s ease;
+}
+
+.rd-applicants h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ================= CONTROLS ================= */
+.apps-controls {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.apps-controls select,
+.apps-controls input {
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+  background: #ffffff;
+}
+
+.apps-controls select {
+  min-width: 260px;
+}
+
+.apps-controls input {
+  flex: 1;
+}
+
+.apps-controls select:focus,
+.apps-controls input:focus {
+  border-color: #042470;
+  box-shadow: 0 0 0 2px rgba(4, 36, 112, 0.12);
+}
+
+/* ================= LIST ================= */
+.app-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ================= CARD ================= */
+.app-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.app-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+/* ================= LEFT ================= */
+.app-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.app-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.app-meta {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* ================= RIGHT ================= */
+.app-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ================= STATUS BADGE ================= */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.status-badge.selected {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.status-badge.rejected {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.status-badge.interview {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+/* ================= ACTIONS ================= */
+.app-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.app-actions button {
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+/* View */
+.app-actions button:first-child {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.app-actions button:first-child:hover {
+  background: #e2e8f0;
+}
+
+/* Select */
+.app-actions button:nth-child(2) {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.app-actions button:nth-child(2):hover {
+  background: #bbf7d0;
+}
+
+/* Reject */
+.app-actions .danger {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.app-actions .danger:hover {
+  background: #fee2e2;
+}
+
+/* Interview */
+.app-actions .secondary {
+  background: #e0e7ff;
+  color: #1e3a8a;
+}
+
+.app-actions .secondary:hover {
+  background: #c7d2fe;
+}
+
+/* ================= EMPTY / LOADING ================= */
+.rd-applicants > div {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

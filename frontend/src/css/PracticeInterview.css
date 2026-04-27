@@ -1,0 +1,18 @@
+.practice-box {
+  max-width: 720px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.practice-question {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.practice-box .btn {
+  margin-top: 16px;
+}

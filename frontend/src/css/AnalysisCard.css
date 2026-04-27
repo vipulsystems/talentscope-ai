@@ -1,0 +1,95 @@
+/* ================= ANALYSIS CARD ================= */
+
+.analysis-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  margin-top: 16px;
+
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- HEADER ---------- */
+
+.analysis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.analysis-header h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.analysis-date {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* ---------- METRICS ---------- */
+
+.analysis-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.metric {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.metric-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.metric-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* ---------- KEYWORDS ---------- */
+
+.analysis-keywords h5 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keyword-chip {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.muted {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 640px) {
+  .analysis-metrics {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,150 @@
+/* ================= WRAPPER ================= */
+.rd-jobpostings {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: fadeIn 0.25s ease;
+}
+
+/* ================= HEADER ================= */
+.jp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.jp-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.jp-header .primary {
+  background: #042470;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.jp-header .primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(4, 36, 112, 0.3);
+}
+
+/* ================= JOB GRID ================= */
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 22px;
+}
+
+/* ================= JOB CARD ================= */
+.job-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+/* ================= CONTENT ================= */
+.job-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.job-card .muted {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.job-meta {
+  font-size: 13px;
+  color: #334155;
+}
+
+/* ================= ACTIONS ================= */
+.job-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+.job-actions button {
+  flex: 1;
+  min-width: 110px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+/* View applicants */
+.job-actions button:first-child {
+  background: #e0e7ff;
+  color: #042470;
+}
+
+.job-actions button:first-child:hover {
+  background: #c7d2fe;
+}
+
+/* Edit */
+.job-actions button:nth-child(2) {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.job-actions button:nth-child(2):hover {
+  background: #e2e8f0;
+}
+
+/* Delete */
+.job-actions .danger {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.job-actions .danger:hover {
+  background: #fee2e2;
+}
+
+/* ================= EMPTY STATE ================= */
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

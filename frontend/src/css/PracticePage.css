@@ -1,0 +1,75 @@
+/* ================= PRACTICE PAGE ================= */
+
+.practice-page {
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ---------- HEADER ---------- */
+
+.practice-header {
+  margin-bottom: 28px;
+}
+
+.practice-header h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.practice-header p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  max-width: 600px;
+}
+
+/* ---------- SECTIONS ---------- */
+
+.practice-section {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.practice-section h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+/* ---------- QUESTIONS ---------- */
+
+.question-list {
+  padding-left: 20px;
+}
+
+.question-list li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ---------- RECORDER ---------- */
+
+.practice-recorder {
+  margin-top: 10px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .practice-page {
+    padding: 16px;
+  }
+
+  .practice-section {
+    padding: 16px;
+  }
+}
