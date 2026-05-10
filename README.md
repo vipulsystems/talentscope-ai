@@ -1,64 +1,337 @@
-# Hi, I'm Vipul Paighan
-### Full Stack Developer | Data Scientist | AI Engineer
-
-I specialize in building **intelligent enterprise applications**. My expertise lies at the intersection of robust backend architectures (Java/Python) and actionable AI insights (Machine Learning/NLP). I don't just build software; I build data-driven solutions that solve real-world business problems.
-
----
-
-## Featured Engineering Projects
-
-### [CrimeIntel AI](https://github.com/vipultechstack/crimeintel-ai)
-**Full-Stack Intelligence Platform**
-*   **The Problem:** Intelligence officers struggle to monitor fragmented data across news, Reddit, and Twitter in real-time.
-*   **The Solution:** A modular React/Node.js system with automated scrapers and Socket.IO for real-time geospatial crime visualization.
-*   **Key Tech:** MongoDB, Leaflet.js, Framer Motion, WebSockets.
-
-### [Real-Time ASL Sign Language Detection](https://github.com/vipulsystems/real-time-asl-sign-language-detection)
-**AI-Powered Assistive Communication**
-*   **The Problem:** Communication barriers for speech-impaired individuals in digital environments.
-*   **The Solution:** An end-to-end AI pipeline using a custom CNN (TensorFlow) and FastAPI to translate hand gestures into text and speech instantly.
-*   **Key Tech:** TensorFlow, MediaPipe, OpenCV, FastAPI, React.
-
-### [TalentScope AI](https://github.com/vipulsystems/talentscope-ai)
-**Next-Gen Recruitment Analytics**
-*   **The Problem:** High-volume hiring makes manual interview evaluation inconsistent and biased.
-*   **The Solution:** An AI recruitment suite that analyzes facial emotions, speech prosody, and resume-to-job matching using NLP.
-*   **Key Tech:** DeepFace, Transformers (BERT), Flask, MongoDB, Redux Toolkit.
-
-### [Vehicle Damage AI System](https://github.com/vipulsystems/vehicle-damage-ai-system)
-**Automated Insurance & Repair Estimation**
-*   **The Problem:** Manual vehicle damage inspection is slow and prone to human error.
-*   **The Solution:** Computer Vision (YOLOv8) integrated with a Flask backend to detect damages and automate repair cost estimation using PostgreSQL.
-*   **Key Tech:** YOLOv8, OpenCV, Flask, PostgreSQL.
-
----
-
-## Technical Arsenal
-
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Data Science & AI** | Machine Learning, NLP, Deep Learning, GenAI, Prompt Engineering, NumPy, Pandas, Scikit-Learn |
-| **Data Analytics** | Power BI, Tableau, Matplotlib, Seaborn, Plotly & Dash, Excel (Advanced) |
-| **Full Stack (Web)** | React.js, Node.js, JavaScript (ES6+), HTML5, CSS3, Tailwind, Bootstrap |
-| **Backend (Java)** | Java, Spring Boot, Spring Security, Spring MVC, Hibernate, Eureka, Microservices |
-| **Backend (Python)** | FastAPI, Flask, Django, Streamlit |
-| **Database & Cloud** | PostgreSQL, MySQL, MongoDB, Git, GitHub, REST APIs |
-
----
-
-## My GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vipulsystems&show_icons=true&theme=radical&count_private=true" alt="Vipul's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipulsystems&layout=compact&theme=radical" alt="Top Languages" />
+
+<img src="frontend/src/assets/HV.png" width="80" />
+
 </p>
 
+<h1 align="center"> TalentScope AI</h1>
+
+<p align="center">
+
+AI-powered recruitment platform for smarter hiring decisions
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Frontend-React-blue" />
+
+<img src="https://img.shields.io/badge/Backend-Flask-green" />
+
+<img src="https://img.shields.io/badge/Database-MongoDB-brightgreen" />
+
+</p>
+
+**TalentScope AI** is an AI-powered recruitment and interview analysis platform designed to help recruiters identify the best candidates and assist candidates in improving their interview performance.
+
 ---
 
-## Let's Connect
-I am open to **Full-time roles** at forward-thinking tech companies and **high-impact Freelance projects**.
+## Overview
 
-*   **Email:** [vipulpaighan.1988@gmail.com](mailto:vipulpaighan.1988@gmail.com)
-*   **LinkedIn:** [linkedin.com/in/vipul-paighan](https://linkedin.com/in/your-profile-link)
-*   **Portfolio:** [vipulpaighan.alwaysdata.net](http://vipulpaighan.alwaysdata.net/)
+TalentScope AI combines **machine learning, NLP, and video analysis** to evaluate candidates across multiple dimensions:
 
-*"Turning complex data into simple, scalable, and intelligent software."*
+* Facial emotion detection
+
+* Speech and tone analysis
+
+* Sentiment analysis
+
+* Resume-to-job matching
+
+* Recruiter analytics dashboard
+
+---
+
+## Features
+
+### Recruiter
+
+* Create and manage job postings
+
+* View applicants and filter candidates
+
+* Analyze interview performance
+
+* Access detailed analytics and reports
+
+* Schedule interviews
+
+### Candidate
+
+* Browse and apply for jobs
+
+* Upload resume
+
+* Attend video interviews
+
+* Practice interviews with AI feedback
+
+* View performance analysis
+
+---
+
+## Screenshots
+
+### 🔹 Home Page
+
+![Home](public/images/auth-bg.png)
+
+### 🔹 Recruiter Dashboard
+
+![Recruiter Dashboard](public/images/recruiter-dashboard.png)
+
+### 🔹 Candidate Dashboard
+
+![Candidate Dashboard](public/images/candidate-dashboard.png)
+
+### 🔹 Interview Analysis
+
+![Analysis](public/images/analysis.png)
+
+---
+
+## Tech Stack
+
+### 🔹 Frontend
+
+* React (Vite)
+
+* Redux Toolkit
+
+* Tailwind CSS
+
+* Axios
+
+### 🔹 Backend
+
+* Flask
+
+* MongoDB (PyMongo)
+
+* JWT Authentication
+
+### 🔹 AI / ML
+
+* DeepFace (emotion detection)
+
+* Transformers (sentiment analysis)
+
+* SpeechRecognition (STT)
+
+* Parselmouth (speech prosody)
+
+* Scikit-learn (resume matching)
+
+---
+
+## Project Structure
+
+```
+
+TalentScope-AI/
+
+│
+
+├── backend/
+
+│ ├── app/
+
+│ ├── routes/
+
+│ ├── models/
+
+│ ├── services/
+
+│ └── utils/
+
+│
+
+├── frontend/
+
+│ ├── src/
+
+│ │ ├── components/
+
+│ │ ├── features/
+
+│ │ ├── pages/
+
+│ │ ├── redux/
+
+│ │ └── api/
+
+│
+
+└── README.md
+
+```
+
+---
+
+## Setup Instructions
+
+### 🔹 1. Clone Repository
+
+```
+
+git clone https://github.com/vipulsystems/talentscope-ai.git
+
+cd talentscope-ai
+
+```
+
+---
+
+### 🔹 2. Backend Setup
+
+```
+
+cd backend
+
+python -m venv venv
+
+venv\Scripts\activate # Windows
+
+# source venv/bin/activate # Mac/Linux
+
+pip install -r requirements.txt
+
+```
+
+#### Create `.env` file:
+
+```
+
+MONGO_URI=mongodb://localhost:27017/interview_db
+
+JWT_SECRET_KEY=your_secret_key
+
+SECRET_KEY=your_secret_key
+
+FLASK_ENV=development
+
+```
+
+#### Run backend:
+
+```
+
+flask run
+
+```
+
+Backend runs at:
+
+```
+
+http://127.0.0.1:5000
+
+```
+
+---
+
+### 🔹 3. Frontend Setup
+
+```
+
+cd frontend
+
+npm install
+
+```
+
+#### Create `.env` file:
+
+```
+
+VITE_API_URL=http://127.0.0.1:5000
+
+```
+
+#### Run frontend:
+
+```
+
+npm run dev
+
+```
+
+Frontend runs at:
+
+```
+
+http://localhost:5173
+
+```
+
+---
+
+## Authentication
+
+* JWT-based authentication
+
+* Role-based access:
+
+* Candidate
+
+* Recruiter
+
+---
+
+## API Base URL
+
+```
+
+http://127.0.0.1:5000/api/v1
+
+```
+
+---
+
+## Example Features in Action
+
+* Upload resume → get similarity score
+
+* Upload interview video → get:
+
+* emotion score
+
+* speech score
+
+* sentiment score
+
+* Recruiter sees:
+
+* overall candidate score
+
+* recommendation (Strong Fit / Needs Review)
+
+---
+
+## Future Enhancements
+
+* Live interview (WebRTC)
+
+* AI question generation
+
+* Resume parser improvements
+
+* Candidate ranking system
+
+* Deployment (Docker + Cloud)
+
+---
+
+## Author
+
+Built by Vipul Paighan
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+*TalentScope AI — Smarter Hiring with AI*
